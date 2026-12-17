@@ -1,0 +1,1 @@
+During live NAV extraction, several AMFI scheme codes returned different fund names from those specified in the project documentation. API responses were preserved separately to maintain data integrity and prevent incorrect fund mapping.
